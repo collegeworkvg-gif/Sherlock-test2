@@ -1,0 +1,9 @@
+{
+  "name": "sherlock-grammar-test",
+  "version": "1.0.0",
+  "description": "A high-stakes grammar testing application with Sherlock Holmes corpus.",
+  "main": "index.html",
+  "dependencies": {
+    "compromise": "^14.10.1"
+  }
+}
